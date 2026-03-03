@@ -1,4 +1,4 @@
-# ¡Hola! Soy Juan Luis Miralles 👋
+# ¡Hola! Soy Juan Luis Miralles 
 
 ### 🚀 Estudiante de Desarrollo de Aplicaciones Web (DAW) | 20 años
 
@@ -6,7 +6,7 @@ Me apasiona el mundo de la informática porque me fascina la capacidad de **crea
 
 ---
 
-### 🛠️ Mi Stack Tecnológico
+### Mi Stack Tecnológico
 
 **Frontend**
 
@@ -24,13 +24,6 @@ Me apasiona el mundo de la informática porque me fascina la capacidad de **crea
 
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
-
----
-
-## 📈 Lo que estoy haciendo ahora
-- 📚 Profundizando en el ecosistema de **Laravel**.
-- 🧪 Experimentando con componentes avanzados en **Angular**.
-- 💻 Desarrollando proyectos personales para poner a prueba mi lógica.
 
 ---
 
